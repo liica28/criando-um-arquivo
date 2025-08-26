@@ -1,5 +1,8 @@
 body {
     background-color: #1D4221
     color:white
-    font-family: "Bai Jamjuree", sans-serif; 
+    font-family: "Bai Jamjuree", sans-serif;
+   display: flex;
+   justify-content: center;
+   align-items: center;
 }
